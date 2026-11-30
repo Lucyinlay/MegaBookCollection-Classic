@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /MegaBookCollection-Classic/MegaBookCollection-Website.zip
+Sitemap: https://lucyinlay.github.io/MegaBookCollection-Classic/sitemap.xml
