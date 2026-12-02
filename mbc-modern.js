@@ -12,7 +12,10 @@
     ['LIBRUSEC.htm','Librusec','Librusec collection','Browse the Librusec book collection.'],
     ['EMULEAMULE.htm','eMule / aMule','eMule and aMule','Applications, resources and links.'],
     ['torrentclients.htm','Torrent clients','Torrent clients','Discover torrent software collections.'],
-    ['mirror-guide.html','Mirror guide','Create your own mirror','Download and customize an independent copy of this site.']
+    ['mirror-guide.html','Mirror guide','Create your own mirror','Download and customize an independent copy of this site.'],
+    ["chinese.html", "中文图书馆", "中文图书馆", "Chinese library · 7 collections"],
+    ["russian.html", "Русская библиотека", "Русская библиотека", "Russian library · 73 collections"],
+    ["french.html", "Bibliothèque française", "Bibliothèque française", "French library · 12 collections"]
   ];
   function el(tag,klass,txt){var e=document.createElement(tag); if(klass)e.className=klass;if(txt!==undefined)e.textContent=txt;return e;}
   function link(url,klass,txt){var a=el('a',klass,txt);a.href=url;return a;}
