@@ -295,3 +295,25 @@ body .WordSection1 table:has(> tbody > tr > td p[data-mbc-china-row="true"]) > t
 body .WordSection1 table.mbc-library-table tr td a.mbc-action.mbc-a-list,
 body .WordSection1 table.mbc-library-table tr td a.mbc-action.mbc-a-list:visited {background:#653f58!important;border-color:#653f58!important;color:#fff!important;-webkit-text-fill-color:#fff!important;}
 body .WordSection1 table.mbc-library-table tr td a.mbc-action.mbc-a-list :is(span,b,strong,font,u,i) {color:#fff!important;-webkit-text-fill-color:#fff!important;}
+
+/* V11.2: compact legacy mastheads; scoped outside collection tables. */
+body .WordSection1 .mbc-classic-intro {padding:12px 16px!important;margin:10px auto 12px!important;height:auto!important;min-height:0!important;}
+body .WordSection1 .mbc-legacy-block {margin-bottom:12px!important;}
+body .WordSection1 .mbc-legacy-content {background:#faf3e6!important;color:#392b25!important;padding:12px 16px!important;max-height:none!important;height:auto!important;min-height:0!important;}
+body .WordSection1 .mbc-legacy-content :is(table,tbody,tr,td,th,div,p,pre,span,b,strong,font,u,i) {background-color:transparent!important;color:#392b25!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;}
+body .WordSection1 .mbc-legacy-content :is(table,tbody,tr,td,th,div) {background-image:none!important;border-color:#c9ad85!important;}
+body .WordSection1 .mbc-legacy-content a,body .WordSection1 .mbc-legacy-content a :is(span,b,strong,font,u,i) {color:#754325!important;}
+body .WordSection1 .mbc-legacy-content #mega-book-mirror {background:transparent!important;color:#392b25!important;}
+body .WordSection1 .mbc-legacy-content #mega-book-mirror :is(p,div,span,b,strong,font) {color:#392b25!important;}
+body .WordSection1 .mbc-legacy-content #mega-book-mirror a {background:#70482f!important;color:#fff!important;border:1px solid #70482f!important;border-radius:4px!important;}
+body .WordSection1 .mbc-legacy-content #mega-book-mirror a :is(span,b,strong,font,u,i) {color:#fff!important;}
+body .WordSection1 :is(.mbc-classic-intro,.mbc-legacy-content) :is(table,tbody,tr,td,th,p,pre,div) {height:auto!important;min-height:0!important;}
+body .WordSection1 :is(.mbc-classic-intro,.mbc-legacy-content) :is(p,pre) {margin-top:4px!important;margin-bottom:4px!important;line-height:1.2!important;}
+body .WordSection1 :is(.mbc-classic-intro,.mbc-legacy-content) > table {margin-top:4px!important;margin-bottom:4px!important;max-width:100%!important;}
+body .WordSection1 :is(.mbc-classic-intro,.mbc-legacy-content) .mbc-header-spacer {display:none!important;}
+body .WordSection1 .mbc-classic-intro #mbc-science-share {background:transparent!important;box-shadow:none!important;border:0!important;margin:4px auto!important;}
+body .WordSection1 .mbc-classic-intro #mbc-science-share :is(tbody,tr,td) {background:transparent!important;border:0!important;}
+body .WordSection1 .mbc-classic-intro #mbc-science-share p {text-align:center!important;text-indent:0!important;}
+body .WordSection1 .mbc-classic-intro #mbc-science-share tr:has(p[data-mbc-china-row]) {background:transparent!important;}
+body .WordSection1 .mbc-classic-intro #mbc-science-share td:has(p[data-mbc-china-row]) {background:transparent!important;}
+@media(max-width:700px){body .WordSection1 :is(.mbc-classic-intro,.mbc-legacy-content){padding:8px!important;}}

@@ -60,6 +60,17 @@
           classicIntro.appendChild(section.firstChild);
         }
       }
+
+      // V11.2: hide only empty Word layout elements in the old masthead.
+      // Keep all original markup, links, media and collection rows intact.
+      Array.prototype.forEach.call(section.querySelectorAll('.mbc-classic-intro,.mbc-legacy-content'),function(intro){
+        function meaningful(n){return !!(n.textContent.replace(/[\s\u00a0\u200b\ufeff]/g,'') || n.querySelector('a[href],img,svg,video,audio,iframe,object,embed,input,button,select,textarea,canvas,[role="button"]'));}
+        Array.prototype.forEach.call(intro.querySelectorAll('p,pre,tr,table'),function(n){
+          if(n.closest('.mbc-library-table,.mbc-table-frame') || n.matches('.mbc-library-table'))return;
+          if(n.tagName==='TR' && n.closest('table').querySelector('[rowspan]'))return;
+          if(!meaningful(n)) n.classList.add('mbc-header-spacer');
+        });
+      });
       contentTables.forEach(function(table){
         table.classList.add('mbc-library-table');var frame=el('div','mbc-table-frame');var caption=el('div','mbc-table-label');
         var rows=Array.prototype.slice.call(table.querySelectorAll('tr'));
